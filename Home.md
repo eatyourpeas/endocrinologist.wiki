@@ -15,10 +15,11 @@ This accepts a body surface area and then uses it to calculate the maintenance a
 
 ## Auxology
 This has several tools within it:
-- Body Surface Area
+- *Body Surface Area*
 This allows the user to calculate the body surface area from weight and height, and choose a calculation method (Mosteller, Boyd, Du Bois, Gehan & George). 
-- Stretched Penile Length / Clitoral Length / Clitoral Width
+- *Stretched Penile Length / Clitoral Length / Clitoral Width*
 This includes normative values of micropenis/clitoromegaly, and draws on published studies and graphs results / returns SDS based on those values. There are ranges for neonates as well as children. Agreement about which references to use, or other references to use are gratefully received - so far only a Bulgarian and an Indian reference are included. Please post in the issues if so.
+- *Final height prediction*: this implements the Bayley-Pinneau tables: here the child's height in inches and the bone age (G&P) are used in a look up table to retrieve the predicted final height. There are 3 sets of tables for each sex, those where the bone age is within a year of chronological age, one where the bone age is more than a year advanced and one where the bone age is a more than a year delayed. This implementation ingests all the tables which I have put [here](https://github.com/rcpch/growth-references/tree/main/bayley-pinneau) (since I could not find them anywhere and had to manually transcribe the data tables from the paper!) 
 
 ## Sodium
 There is currently only one sodium tool here, but for sure there is scope to broaden this. This has a list of commonly used fluids (normal saline, hartmann's etc) and allows the user to to calculate for a given Na concentration in the bag, what the expected rise in plasma Na would be.
