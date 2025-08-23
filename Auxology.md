@@ -1,5 +1,6 @@
 Auxology has been broken out into a category holding a series of tools.
-* [Final Height](/Auxology/Final-Height/)
+* Final Height
+  * [Bayley Pinneau](Bayley-Pinneau)
 * Genital Sizes
 * Body Surface Area calculator
 
