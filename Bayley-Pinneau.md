@@ -6,6 +6,29 @@ This is the original paper and builds on the Greulich & Pyle bone age references
 
 The reference children are broken into 3 categories for each sex: those where bone age is within 1 year of chronological, those where bone age is more than a year delayed, and those whose bone age is more than a year advanced. This yields 3 datasets for each sex, six in total.
 
+The heights are provided in inches, and bone ages are in 3-month intervals. 
+
+## Methodology
+First a Greulich & Pyle bone age is performed and the correct table is selected for degree of delay/advancement and sex. The child's height is selected from the first column and cross-referenced against the bone age. Bilinear interpolation is performed for bone ages and heights that fall between values. This reports back the estimated final height in inches.
+
+As it says in the paper:
+> "For
+example: A 13-year-old boy with an
+SA of 13 years 3 months is 60 inches
+tall. From Table IIB we find 60 inches
+in the left-hand column and follow
+across this row to the SA column of
+13-3. The figure at this intersection,
+67.4 inches, is the predicted mature
+height for this boy. If the measures
+or SA's do not fall exactly at the one-
+inch or three-month intervals, or are
+outside the range of prediction given
+in the table, we may interpolate, or
+make direct computations."
+
+## Reference Data
+
 ### Boys - Bone Age Advanced By More Than A Year of Chronological
 |SKELETAL AGES 7 THROUGH 11 YEARS||||||||||||||||||||||||||||||||||||||||||
 |--------------------------------|------|------|------|------|------|------|------|------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
