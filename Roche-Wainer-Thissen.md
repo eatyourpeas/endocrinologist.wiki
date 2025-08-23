@@ -1,5 +1,3 @@
-# Roche Wainer Thissen
-
 This comprises two references, the original:
 
 > Roche AF, Wainer H, Thissen D. The RWT method for the prediction of adult stature. Pediatrics. 1975 Dec;56(6):1027-33. PMID: 172855.
