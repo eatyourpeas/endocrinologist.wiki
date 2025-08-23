@@ -1,11 +1,11 @@
 # Wiki Navigation
 
-* [Endocrinologist](Endocrinologist)
+* [Endocrinologist](Home)
 * [Auxology](Auxology)
-  * [Final Height](Auxology/Final-Height)
-    * [Bayley Pinneau](Auxology/Final-Height/Bayley-Pinneau)
-    * [Roche-Wainer-Thissen](Auxology/Final-Height/Roche-Wainer-Thissen)
-    * [Tanner Whitehouse III](Auxology/Final-Height/Tanner-Whitehouse-III)
+  * Final Height
+    * [Bayley Pinneau](Bayley-Pinneau)
+    * [Roche-Wainer-Thissen](Roche-Wainer-Thissen)
+    * [Tanner Whitehouse III](Tanner-Whitehouse-III)
 * [Glucose](Glucose)
 * [Salt](Salt)
 * [Deployment](Deployment)
