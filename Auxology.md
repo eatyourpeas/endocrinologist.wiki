@@ -1,6 +1,7 @@
 Auxology has been broken out into a category holding a series of tools.
 * Final Height
   * [Bayley Pinneau](Bayley-Pinneau)
+  * [Roche Wainer Thissen](Roche-Wainer-Thissen)
 * Genital Sizes
 * Body Surface Area calculator
 
