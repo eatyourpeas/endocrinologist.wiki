@@ -1,8 +1,6 @@
 
 <img width="150" height="150" alt="foreground" src="https://github.com/user-attachments/assets/e5b27296-b585-4002-a203-85400f383057" />
 
-# Endocrinologist
-
 This is an app for paediatric endocrinologists everywhere. The 'paediatric' (rather than 'pediatric') is not exclusive, but I am a UK-based clinician so the language and focus is for the UK, but if others prefer different language or ideas, please post them in the issues and I will accommodate. Clinical medicine should be inclusive and collaborative above all.
 
 The tools here are not exhaustive and include:
