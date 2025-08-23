@@ -1,5 +1,5 @@
 Auxology has been broken out into a category holding a series of tools.
-* [Final Height](Auxology/Final Height)
+* [Final Height](Auxology/Final-Height)
 * Genital Sizes
 * Body Surface Area calculator
 
