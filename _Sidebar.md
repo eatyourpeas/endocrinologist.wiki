@@ -1,6 +1,6 @@
 # Wiki Navigation
 
-* [Endocrinology](Endocrinology - Home)
+* [Endocrinology](Endocrinology)
 * [Auxology](Auxology)
   * [Final Height](Auxology/Final-Height)
     * [Bayley Pinneau](Auxology/Final-Height/Bayley-Pinneau)
