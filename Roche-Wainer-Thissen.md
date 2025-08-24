@@ -15,7 +15,7 @@ The tables are organised with age in years and months (at 3-monthly intervals)  
 
 For each of the parameters, the associated coefficient in the table relating to the age is multiplied by the measurement value (in the paper the word 'weight' is used rather than coefficient).
 
-This is the worked out example from the paper (see further down for the tables)
+This is the worked out example from the paper (see further down for the tables) for a 6y 4-mth old boy:
 
 | Variable | Value | Weight | Positive | Negative |
 | -- | -- | -- | -- | -- |
