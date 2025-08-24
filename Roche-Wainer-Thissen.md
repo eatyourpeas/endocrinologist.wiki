@@ -6,7 +6,7 @@ and the adjusted:
 
 > Khamis HJ, Guo S. Improvement in the Roche-Wainer-Thissen stature prediction model: A comparative study. Am J Hum Biol. 1993;5(6):669-679. doi: 10.1002/ajhb.1310050609. PMID: 28548358.
 
-The RWT sees itself as an improvement on the [Bayley Pinneau](Bayley-Pinneau), which it argues is inaccurate for girls who are either advanced or delayed. Sample size is 'about a hundred' white children of each sex from the Fels Institute in Southwestern Ohio. The researchers collected a large range of data (78 are quoted) on each of the children and using regression analysis identified the four most predictive features. The data is longitudinal, capturing from 1-16y in boys, 1-14 y in girls.
+The RWT sees itself as an improvement on the [Bayley Pinneau](Bayley-Pinneau), which it argues is inaccurate for girls who are either advanced or delayed. Sample size is 'about a hundred' white children of each sex from the Fels Institute in Southwestern Ohio. The researchers collected a large range of data (78 parameters are quoted) on each of the children and using regression analysis identified the four most predictive features. The data is longitudinal, capturing from 1-16y in boys, 1-14 y in girls.
 
 The adjusted method was published by a different group, but also from Ohio in 1993. They updated the underlying dataset using a range of statistical techniques (including methods they devised themselves (cf multivariate semi-metric smoothing). The paper goes into a lot of detail about the methodology employed, and the end effect was to update the 'weights' in the tables but keep the same parameters. Both data sets are included below.
 
