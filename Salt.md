@@ -15,6 +15,23 @@ Total body water is calculated in the under 11s using an equation and a lookup t
 Total body water in children is not easy to calculate - the best reference for this is:
 > Wells JC, Fewtrell MS, Davies PS, Williams JE, Coward WA, Cole TJ. Prediction of total body water in infants and children. Arch Dis Child. 2005 Sep;90(9):965-71. doi: 10.1136/adc.2004.067538. PMID: 16113134; PMCID: PMC1720559.
 
+The equation requires the constants taken from the table below:
+```dart
+  // Wells JC, Fewtrell MS, Davies PS, Williams JE, Coward WA, Cole TJ. Prediction of total body water in infants and children. Arch Dis Child. 2005 Sep;90(9):965-71. doi: 10.1136/adc.2004.067538. PMID: 16113134; PMCID: PMC1720559.
+  double constant = -2.952;
+  double lnWt = 0.551;
+  double lnHt = 0.796;
+  double femaleConstant = -0.047;
+  double ageConstant = 0.008;
+
+  double lnTotalBodyWeight = constant + lnWt * Math.log(weight) + lnHt * Math.log(height) + ageConstant * age;
+  if (sex == Sex.female) {
+    lnTotalBodyWeight += femaleConstant;
+  }
+
+  return Math.exp(lnTotalBodyWeight);
+```
+
 The two worked out examples in the paper include:
 > Boy aged 4.4 years, weight 17.0 kg, height 106 cm, sex scored as zero:\
 lnTBW = -2.952 + (0.551 x ln17) + (0.796 x ln106) + (0.008 x 4.4) = 2.36\
