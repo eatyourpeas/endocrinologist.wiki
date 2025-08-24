@@ -19,10 +19,10 @@ This is the worked out example from the paper (see further down for the tables)
 
 | Variable | Value | Weight | Positive | Negative |
 | -- | -- | -- | -- | -- |
-| Recumbent length | 108.7 | 1.143 | 124.244 | - |
-| Weight | 17.4 | -0.512 | - | -8.909 |
-| Midparent stature | 169.0 | 0.389 | 65.741 |- |
-| Skeletal age | 5.4 | -0.123 | 0.664 | - |
+| Recumbent length | 108.7 cm | 1.143 | 124.244 | - |
+| Weight | 17.4 kg | -0.512 | - | -8.909 |
+| Midparent stature | 169.0 cm | 0.389 | 65.741 |- |
+| Skeletal age | 5.4 y | -0.123 | 0.664 | - |
 | Constant | - | - | - | - | 12.901 |
 
 | Results | total positives | total negatives |
