@@ -2,7 +2,7 @@ In contrast to the other final height prediction methods, the Tanner-Whitehouse 
 
 > Tanner JM, Whitehouse RH, Marshall WA, Carter BS. Prediction of adult height from height, bone age, and occurrence of menarche, at ages 4 to 16 with allowance for midparent height. Arch Dis Child. 1975 Jan;50(1):14-26. doi: 10.1136/adc.50.1.14. PMID: 164838; PMCID: PMC1544488.
 
-Published in 1975, this comes after Bayley Pinneau and the original RWT methods, but before the revised RWT. The reference group are 116 boys and 95 girls from the Harpenden Growth Study and the London group of the International Children's Centre longitudinal study. The authors say that the bone age alone is accurate to +/- 7cm for boys aged 4-12 y, and from 13-14 y olds, within +/- 6 cm. Premenarcheal girls it predicts within 5 cm for 12y olds, 4cm for 13 y olds. For postmenarcheal girls, it is accurate to +/- 4 y for 12 y olds, and +/- 3 cm for 13y olds. The addition of midparental height to bone age improves accuracy further.
+Published in 1975, this comes after Bayley Pinneau and the original RWT methods, but before the revised RWT. The reference group are 116 boys and 95 girls from the Harpenden Growth Study and the London group of the International Children's Centre longitudinal study. The authors say that the bone age alone is accurate to +/- 7cm for boys aged 4-12 y, and from 13-14 y olds, within +/- 6 cm. Premenarcheal girls it predicts within 5 cm for 12y olds, 4cm for 13 y olds. For postmenarcheal girls, it is accurate to +/- 4 y for 12 y olds, and +/- 3 cm for 13y olds. The addition of midparental height to bone age improves accuracy further, though as the authors themselves say, in their cohort of reference children, measured parental heights were few and therefore this aspect of the data is less certain. The mean midparental height in the sample was 168 cm, and they calculated that ~1/3 of the difference between the midparental height and the mean can be subtracted or added to the final height prediction.
 
 ## Methodology
 
@@ -16,10 +16,10 @@ centile. His RUS bone age turns out to be 11.0 'years'.
 His parents heights are 170.0 cm (5' 6") and 160.0 cm
 (5' 3"). He is thus a typical case of the small/delay
 diagnosis (Tanner, 1973). From Table V, his predicted height is given as
-136.0 x 1.03 - 12.5 x 3.4 - 11.0 x 3.2 + 103.0 = 165-3
+136.0 x 1.03 - 12.5 x 3.4 - 11.0 x 3.2 + 103.0 = 165.3
 cm. This is at about the 10th centile of adult height; the
 parents however are at the 25th centile and 30th centile;
-thus midparentheight is 165.0 cm which is 3.0 cm below
+thus midparent height is 165.0 cm which is 3.0 cm below
 the local average of 168.0. Thus 1/3 of 3.0 cm = 1.0cm
 should be subtracted to allow for parents' heights. The final prediction is therefore 164.3 cm (5'5"). The limits
 of accuracy are given by twice the residual standard
