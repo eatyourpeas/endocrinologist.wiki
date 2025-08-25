@@ -87,5 +87,6 @@ TBW = −14.77 + 0.18 (stature) + 0.25(weight) for girls.
 
 #### Reference Note 1
 Mellits ED, Cheek DB. The assessment of body water and fatness from infancy to adulthood. Monogr Soc Res Child Dev. 1970 Oct;35(7):12-26. PMID: 5508380.
+
 #### Reference Note 2
 Morgenstern BZ, Mahoney DW, Warady BA. Estimating total body water in children on the basis of height and weight: a reevaluation of the formulas of Mellits and Cheek. J Am Soc Nephrol. 2002 Jul;13(7):1884-8. doi: 10.1097/01.asn.0000019920.30041.95. PMID: 12089384.
