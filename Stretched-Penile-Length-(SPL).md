@@ -155,3 +155,9 @@ This large study examined 1276 children, from 1-14y, referred to paediatric surg
 | 19 | p50 | 173.5 | 69.5 | 9.5 | 9.5 | 15.0 | 15.0 |
 | 19 | p5 | 163.17 | 57.0 | 8.0 | 8.2 | 10.0 | 10.0 |
 | 19 | p95 | 184.0 | 89.45 | 11.0 | 11.35 | 25.0 | 25.0 |
+
+### USA
+This large study is from New York, published 1943. It studies 1500 boys aged birth to 25y. Although there are some centile curves, the underlying data is not published.
+
+#### Reference
+>Schonfeld, William A.. “PRIMARY AND SECONDARY SEXUAL CHARACTERISTICS: STUDY OF THEIR DEVELOPMENT IN MALES FROM BIRTH THROUGH MATURITY, WITH BIOMETRIC STUDY OF PENIS AND TESTES.” JAMA Pediatrics 65 (1943): 535-549.
