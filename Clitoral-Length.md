@@ -1,4 +1,4 @@
-Clitoromegaly, particularly in neonate, can be a presenting complaint of hyperandrogenism in the fetal period. Clinical findings though can be ambiguous, so as with micropenis, reference data are helpful.
+Clitoromegaly, particularly in neonates, can be a presenting complaint of hyperandrogenism in the fetal period. Clinical findings though can be ambiguous, so as with micropenis, reference data are helpful.
 
 This Iranian reference (2020) presents clitoral measurements (length and width) of 580 infants from 28 to 42 weeks gestation.
 
