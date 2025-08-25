@@ -1,4 +1,4 @@
-# Wiki Navigation
+# Endocrinologist Navigation
 
 * [Endocrinologist](Home)
 * [Auxology](Auxology)
