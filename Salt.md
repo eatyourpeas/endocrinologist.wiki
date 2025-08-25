@@ -10,7 +10,7 @@ The underlying equation is: \
 This is taken from this reference:
 > Baran D, Hutchinson TA. The outcome of hyponatremia in a general hospital population. Clin Nephrol. 1984;22:72–76.
 
-Total body water calculation in children is complicated. Equations developed from studies in the 1970s[[1|Salt#reference-note-1]], [[2|Salt#reference-note-2]] are less accurate due to the obesity epidemic. The gold standard for measuring total body water is using deuterium dilution, though other studies use the less invasive bioimpedance. The references used here include:
+Total body water calculation in children is complicated. Equations developed from studies in the 1970s[[¹|Salt#references]], [[²|Salt#references]] are less accurate due to the obesity epidemic. The gold standard for measuring total body water is using deuterium dilution, though other studies use the less invasive bioimpedance. The references used here include:
 
 
 > Wells JC, Fewtrell MS, Davies PS, Williams JE, Coward WA, Cole TJ. Prediction of total body water in infants and children. Arch Dis Child. 2005 Sep;90(9):965-71. doi: 10.1136/adc.2004.067538. PMID: 16113134; PMCID: PMC1720559.
@@ -86,8 +86,6 @@ TBW = −14.77 + 0.18 (stature) + 0.25(weight) for girls.
 | 0.526 | Plasma-Lyte 148 | 140 |
 | 0.526 | Plasma-Lyte A | 140 |
 
-#### Reference Note 1
-Mellits ED, Cheek DB. The assessment of body water and fatness from infancy to adulthood. Monogr Soc Res Child Dev. 1970 Oct;35(7):12-26. PMID: 5508380.
-
-#### Reference Note 2
-Morgenstern BZ, Mahoney DW, Warady BA. Estimating total body water in children on the basis of height and weight: a reevaluation of the formulas of Mellits and Cheek. J Am Soc Nephrol. 2002 Jul;13(7):1884-8. doi: 10.1097/01.asn.0000019920.30041.95. PMID: 12089384.
+#### References
+1. Mellits ED, Cheek DB. The assessment of body water and fatness from infancy to adulthood. Monogr Soc Res Child Dev. 1970 Oct;35(7):12-26. PMID: 5508380.
+2. Morgenstern BZ, Mahoney DW, Warady BA. Estimating total body water in children on the basis of height and weight: a reevaluation of the formulas of Mellits and Cheek. J Am Soc Nephrol. 2002 Jul;13(7):1884-8. doi: 10.1097/01.asn.0000019920.30041.95. PMID: 12089384.
