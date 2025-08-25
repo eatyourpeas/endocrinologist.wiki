@@ -4,7 +4,7 @@ Requirements and dosing are general considered in terms of equivalence to hydroc
 
 Nationally-accepted maintenance doses in children are:
 - maintenance: **8-10** mg/m²/day (in CAH this is higher: **10-15** mg/m²/day[¹](#references) and [NICE](https://www.nice.org.uk/guidance/ng243/chapter/recommendations#:~:text=Consider%20higher%20doses%20with%20specialist,2%20to%203%20divided%20doses.&text=Prednisolone%20(if%20they%20have%20stopped,mg%20to%205%20mg%20orally.))
-- illness: **30** mg/m²/day
+- illness: **30-50** mg/m²/day
 Dosing in neonates is typically four times a day, children three, adults usually two.
 
 When calculating maintenance doses, the clinician has to know what glucocorticoids the child is on (or has been on) and for how long. Some children (particularly those post transplant) maybe on prednisolone longterm, for example, and this needs taking into account when calculating their maintenance.
