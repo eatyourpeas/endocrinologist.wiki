@@ -7,7 +7,8 @@ This study examined a total of 585 infants, 336 (57.43%) preterm and 249 (42.57%
  2016 with gestational age between 26 and 41 weeks.
 
 #### Reference
->Halil H, Oğuz ŞS. Establishment of normative data for stretched penile length in Turkish preterm and term newborns. Turk J Pediatr. 2017;59(3):269-273. doi: 10.24953/turkjped.2017.03.006.PMID: 29376571.
+>Halil H, Oğuz ŞS. Establishment of normative data for stretched penile length in Turkish preterm and term newborns. Turk J Pediatr. 2017;59(3):269-273. doi: 10.24953/turkjped.2017.03.006.PMID: 29376571.\
+[Download Paper](https://github.com/eatyourpeas/endocrinologist/blob/main/references/genital_characteristics/halil_et_al_neonatal_spl.pdf)
 
 #### Data
 | gestationalWeeks | numberOfCases | medianSize | meanSize | sds | minimumSize | maximumSize |
@@ -33,7 +34,8 @@ This study examined a total of 585 infants, 336 (57.43%) preterm and 249 (42.57%
 This is a postmortem study of 68 male, 33 female fetus of different gestations. The underlying data is not included in the paper
 
 #### Reference
->Feldman KW, Smith DW. Fetal phallic growth and penile standards for newborn male infants. J Pediatr. 1975 Mar;86(3):395-8. doi: 10.1016/s0022-3476(75)80969-3. PMID: 1113226.
+>Feldman KW, Smith DW. Fetal phallic growth and penile standards for newborn male infants. J Pediatr. 1975 Mar;86(3):395-8. doi: 10.1016/s0022-3476(75)80969-3. PMID: 1113226.\
+[Download Paper](https://github.com/eatyourpeas/endocrinologist/blob/main/references/genital_characteristics/Fetal-phallic-growth-and-penile-standards-for-newb.pdf)
 
 ## Children
 There are more available references for children than neonates.
@@ -42,7 +44,8 @@ There are more available references for children than neonates.
 This large study examined 1276 children, from 1-14y, referred to paediatric surgery for ‘conditions not affecting penile length’. It reports 5-95th centiles. This study is also interesting because the parameters used are height and weight as well as age.
 
 #### Reference
->Goel, Prabudh et al., Journal of Pediatric Urology, Volume 21, Issue 2, 454 - 459, April 2025
+>Goel, Prabudh et al., Journal of Pediatric Urology, Volume 21, Issue 2, 454 - 459, April 2025\
+[Download Paper](https://github.com/eatyourpeas/endocrinologist/blob/main/references/genital_characteristics/indian-reference-2025.pdf)
 
 #### Data
 
@@ -67,6 +70,7 @@ This large study examined 1276 children, from 1-14y, referred to paediatric surg
 
 #### Reference
 >Tomova A, Deepinder F, Robeva R, Lalabonova H, Kumanov P, Agarwal A. Growth and Development of Male External Genitalia: A Cross-sectional Study of 6200 Males Aged 0 to 19 Years. Arch Pediatr Adolesc Med. 2010;164(12):1152–1157. doi:10.1001/archpediatrics.2010.223
+[Download Paper](https://github.com/eatyourpeas/endocrinologist/blob/main/references/genital_characteristics/bulgarian_reference.pdf)
 
 #### Data
 | age (y) | centile | heightCm | weightKg | penileLengthCm | penileCircumferenceCm | rightTestisVolumeMl | leftTestisVolumeMl |
