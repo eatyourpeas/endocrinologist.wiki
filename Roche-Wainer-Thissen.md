@@ -1,10 +1,12 @@
 This comprises two references, the original:
 
-> Roche AF, Wainer H, Thissen D. The RWT method for the prediction of adult stature. Pediatrics. 1975 Dec;56(6):1027-33. PMID: 172855.
+> Roche AF, Wainer H, Thissen D. The RWT method for the prediction of adult stature. Pediatrics. 1975 Dec;56(6):1027-33. PMID: 172855.\
+[Download Paper](https://github.com/eatyourpeas/endocrinologist/blob/main/references/final_height/%23%20RWT%20method%20-%20original.pdf)
 
 and the adjusted:
 
-> Khamis HJ, Guo S. Improvement in the Roche-Wainer-Thissen stature prediction model: A comparative study. Am J Hum Biol. 1993;5(6):669-679. doi: 10.1002/ajhb.1310050609. PMID: 28548358.
+> Khamis HJ, Guo S. Improvement in the Roche-Wainer-Thissen stature prediction model: A comparative study. Am J Hum Biol. 1993;5(6):669-679. doi: 10.1002/ajhb.1310050609. PMID: 28548358.\
+[Download Paper](https://github.com/eatyourpeas/endocrinologist/blob/main/references/final_height/%23%20adjusted%20RWT.pdf)
 
 The RWT sees itself as an improvement on the [Bayley Pinneau](Bayley-Pinneau), which it argues is inaccurate for girls who are either advanced or delayed. Sample size is 'about a hundred' white children of each sex from the Fels Institute in Southwestern Ohio. The researchers collected a large range of data (78 parameters are quoted) on each of the children and using regression analysis identified the four most predictive features. The data is longitudinal, capturing from 1-16y in boys, 1-14 y in girls.
 
