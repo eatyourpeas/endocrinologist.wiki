@@ -13,7 +13,8 @@ When calculating maintenance doses, the clinician has to know what glucocorticoi
 When prescribing hydrocortisone there is some latitude often and rounding doses up to the nearest 1.25 mg (depending on the prepation) sometimes makes picking a dose more practical to give.
 - granules (Alkindi): comes in 0.5/1/2/5 mg capsules
 - modified release (Efmody/Chronocort): comes in 5mg or 10mg capsules
-- tablets: 10mg: come prescored so can be cut into quarter. Also are soluble, so can be made up with water.
+- tablets: 10mg: come prescored so can be cut into quarters. Also, they are soluble, so can be made up with water.
+- oral solutions: comes as 10mg/5ml (hydrocortisone sodium phosphate)
 
 ## Emergencies and Sick Days
 The British Society of Paediatric Endocrinology BSPED have published [guidance](https://www.bsped.org.uk/adrenal-insufficiency) for clinicians and families.
