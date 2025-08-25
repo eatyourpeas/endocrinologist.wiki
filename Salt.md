@@ -10,12 +10,16 @@ The underlying equation is: \
 This is taken from this reference:
 > Baran D, Hutchinson TA. The outcome of hyponatremia in a general hospital population. Clin Nephrol. 1984;22:72–76.
 
-Total body water is calculated in the under 11s using an equation and a lookup table from this publication. 
+Total body water calculation in children is complicated. Equations developed from studies in the 1970s[^1][^2] are less accurate due to the obesity epidemic. The gold standard for measuring total body water is using deuterium dilution, though other studies use the less invasive bioimpedance. The references used here include:
 
-Total body water in children is not easy to calculate - the best reference for this is:
 > Wells JC, Fewtrell MS, Davies PS, Williams JE, Coward WA, Cole TJ. Prediction of total body water in infants and children. Arch Dis Child. 2005 Sep;90(9):965-71. doi: 10.1136/adc.2004.067538. PMID: 16113134; PMCID: PMC1720559.
 
-The equation requires the constants taken from the table below:
+>Chumlea WC, Schubert CM, Reo NV, Sun SS, Siervogel RM. Total body water volume for white children and adolescents and anthropometric prediction equations: the Fels Longitudinal Study. Kidney Int. 2005 Nov;68(5):2317-22. doi: 10.1111/j.1523-1755.2005.00692.x. PMID: 16221235.
+
+Wells et al. examined 672 white English children from Cambridge (265 infants aged 1 year; 407 children and adolescents aged 1–19 years) during the period 1990–2003 and report accuracy up to 12y. Chumlea et al. report mixed longitudinal data were from 124 white boys
+and 116 white girls 8 to 20 years of age from Ohio, USA. Both studies used the deuterium dilution method.
+
+For the under 12s, the constants recommended by Wells et al (see full table below):
 ```dart
   // Wells JC, Fewtrell MS, Davies PS, Williams JE, Coward WA, Cole TJ. Prediction of total body water in infants and children. Arch Dis Child. 2005 Sep;90(9):965-71. doi: 10.1136/adc.2004.067538. PMID: 16113134; PMCID: PMC1720559.
   double constant = -2.952;
@@ -41,7 +45,12 @@ TBW (l) = 10.55
 lnTBW = -2.952 + (0.551 x ln5.95) + (0.796 x ln62) - 0.047 + (0.008 x 0.23) = 1.27\
 TBW (l) = 3.56
 
+For the over 12s, Chumlea et al recommend:\
+TBW = −25.87 + 0.23 (stature) + 0.37(weight) for boys\
+TBW = −14.77 + 0.18 (stature) + 0.25(weight) for girls.
+
 ## Total Body Water Reference
+>Wells JC, Fewtrell MS, Davies PS, Williams JE, Coward WA, Cole TJ. Prediction of total body water in infants and children. Arch Dis Child. 2005 Sep;90(9):965-71. doi: 10.1136/adc.2004.067538. PMID: 16113134; PMCID: PMC1720559.
 
 | Predictor | Coefficient | SE of coefficient | t | p | Standard error of the estimate | r² |
 |---|---|---|---|---|---|---|
@@ -75,3 +84,6 @@ TBW (l) = 3.56
 | 0.6 | Hartmann's (Compound Lactate) | 131 |
 | 0.526 | Plasma-Lyte 148 | 140 |
 | 0.526 | Plasma-Lyte A | 140 |
+
+[^1]:Mellits ED, Cheek DB. The assessment of body water and fatness from infancy to adulthood. Monogr Soc Res Child Dev. 1970 Oct;35(7):12-26. PMID: 5508380.
+[^2]:Morgenstern BZ, Mahoney DW, Warady BA. Estimating total body water in children on the basis of height and weight: a reevaluation of the formulas of Mellits and Cheek. J Am Soc Nephrol. 2002 Jul;13(7):1884-8. doi: 10.1097/01.asn.0000019920.30041.95. PMID: 12089384.
