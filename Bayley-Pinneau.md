@@ -1,6 +1,7 @@
 This is the oldest final height prediction tool
 
-> BAYLEY N, PINNEAU SR. Tables for predicting adult height from skeletal age: revised for use with the Greulich-Pyle hand standards. J Pediatr. 1952 Apr;40(4):423-41. doi: 10.1016/s0022-3476(52)80205-7. PMID: 14918032.
+> BAYLEY N, PINNEAU SR. Tables for predicting adult height from skeletal age: revised for use with the Greulich-Pyle hand standards. J Pediatr. 1952 Apr;40(4):423-41. doi: 10.1016/s0022-3476(52)80205-7. PMID: 14918032.\
+[Download Paper](https://github.com/eatyourpeas/endocrinologist/blob/main/references/final_height/Bayley%20and%20Pinneau%20Tables.pdf)
 
 This is the original paper and builds on the Greulich & Pyle bone age references. It has a reference set of 192 children from Berkeley, California, USA (103 boys, 89 girls) who were measured and x-rayed from 8-18 y. It uses a concept of percentage mature height (PMH) by corelating the final height of these reference children against their bone ages at different chronological ages.
 
