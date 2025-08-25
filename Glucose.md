@@ -8,7 +8,7 @@ The basic equation is `infusionRate * glucoseConcentration / weight / 6`\
 
 The percentage of the dextrose in the drip / PN can be added to that in the milk (accounting for frequency of feeds), to generate the totals to substitute into the equation above.
 
-| Milk | Carbs (g/100ml) |
+| Milk | g/100ml |
 | :--- | :--- |
 | Aptamil 1 First Milk | 7.0 |
 | Aptamil Profutura 1 First Infant Milk | 7.0 |
@@ -81,4 +81,20 @@ The percentage of the dextrose in the drip / PN can be added to that in the milk
 | Abbott Nutrition Similac High Energy | 10.3 |
 | SHS Nutricia Infatrini | 10.3 |
 | SMA High Energy | 9.8 |
-| Mead Johnson Enfamil AR |
+| Mead Johnson Enfamil AR | 7.6 |
+| Cow & Gate Infasoy | 7.0 |
+| SMA Wysoy | 6.9 |
+| Mead Johnson Enfamil O-Lac | 7.2 |
+| SMA LF | 7.2 |
+| Aptamil Preterm | 8.4 |
+| Cow & Gate Nutriprem 1 | 8.4 |
+| SMA Gold Prem 1 | 8.4 |
+| Cow & Gate Nutriprem 2 | 7.5 |
+| SMA Gold Prem 2 | 7.5 |
+| SHS Nutricia Caprilon | 7.0 |
+| SHS Nutricia Monogen | 12.0 |
+| Vitaflo Lipistart | 8.3 |
+| SHS Nutricia Galactomin 17 | 7.3 |
+| SHS Nutricia Galactomin 19 | 6.4 |
+| SHS Nutricia Kindergen | 11.8 |
+| Vitaflo Renastart | 12.5 |
