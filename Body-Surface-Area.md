@@ -10,7 +10,8 @@ BSA = 0.016667 × W0.5 × H0.5
 W = weight in kg and H = height in cm
 
 ### Reference
-> Mosteller RD. "Simplified calculation of body-surface area". N Engl J Med 1987; 317:1098. PMID 3657876.
+> Mosteller RD. "Simplified calculation of body-surface area". N Engl J Med 1987; 317:1098. PMID 3657876.\
+[Download Paper](https://github.com/eatyourpeas/endocrinologist/blob/main/references/body_surface_area/mosteller.pdf)
 
 ## Boyd
 
