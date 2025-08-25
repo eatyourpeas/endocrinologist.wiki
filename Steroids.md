@@ -7,7 +7,7 @@ Nationally-accepted maintenance doses in children are:
 - illness: **30-50** mg/m²/day
 Dosing in neonates is typically four times a day, children three, adults usually two.
 
-When calculating maintenance doses, the clinician has to know what glucocorticoids the child is on (or has been on) and for how long. Some children (particularly those post transplant) maybe on prednisolone longterm, for example, and this needs taking into account when calculating their maintenance.
+When calculating maintenance doses, the clinician has to know what glucocorticoids the child is on (or has been on) and for how long. Some children (particularly those post-transplant) maybe on prednisolone long-term, for example, and this needs taking into account when calculating their maintenance.
 
 ## Preparations
 When prescribing hydrocortisone there is some latitude often and rounding doses up to the nearest 1.25 mg (depending on the prepation) sometimes makes picking a dose more practical to give.
