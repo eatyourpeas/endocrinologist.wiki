@@ -3,7 +3,8 @@ Clitoromegaly, particularly in neonate, can be a presenting complaint of hyperan
 This Iranian reference (2020) presents clitoral measurements (length and width) of 580 infants from 28 to 42 weeks gestation.
 
 ## Reference
->Alaei M, Rohani F, Norouzi E, Hematian Boroujeni N, Tafreshi RI, Salehiniya H, Soheilipour F., The Nomogram of Clitoral Length and Width in Iranian Term and Preterm Neonates., Front Endocrinol (Lausanne). 2020;11:297.
+>Alaei M, Rohani F, Norouzi E, Hematian Boroujeni N, Tafreshi RI, Salehiniya H, Soheilipour F., The Nomogram of Clitoral Length and Width in Iranian Term and Preterm Neonates., Front Endocrinol (Lausanne). 2020;11:297.\
+[Download Paper](https://github.com/eatyourpeas/endocrinologist/blob/main/references/genital_characteristics/iranian-neonatal.pdf)
 
 ## Data
 | Gestational Weeks | Number of Cases | Mean Width | Mean Width One SDS | Mean Width Two SDS | Mean Width Three SDS | Mean Length | Mean Length One SDS | Mean Length Two SDS | Mean Length Three SDS |
