@@ -154,5 +154,5 @@ This safety case is **living documentation** — updated with each new version a
 **Last Updated**: 
 2025-09-15  
 **Maintained by**: Eatyourpeas Ltd
-**Contact**: clinical-safety@eatyourpeas.co.uk  
+**Contact**: admin@eatyourpeas.co.uk  
 **GitHub**: https://github.com/eatyourpeas/endocrinologist
