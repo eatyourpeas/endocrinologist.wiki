@@ -15,3 +15,4 @@
 * [Deployment](Deployment)
   * [Creating a Release](Deployment/Creating-a-Release)
 * [Clinical Safety](Clinical-Safety)
+  * [Clinical Safety Clinical Case](Clinical-Safety/Clinical-Safety-Clinical-Case)
