@@ -45,5 +45,5 @@ This CRMS will be reviewed and maintained in accordance with the the Eatyourpeas
 | Title | Detail |
 |--|--|
 |***Last Updated:***| 2025-09-15 |
-|***Maintained by:*** | Eatyourpeas Ltd Contact: [clinical-safety@eatyourpeas.co.uk](mailto:clinical-safety@eatyourpeas.co.uk) |
+|***Maintained by:*** | Eatyourpeas Ltd Contact: [admin@eatyourpeas.co.uk](mailto:clinical-safety@eatyourpeas.co.uk) |
 |***GitHub:*** | https://github.com/eatyourpeas/endocrinologist |
