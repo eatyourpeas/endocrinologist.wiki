@@ -3,8 +3,6 @@ title: Clinical Risk Management System
 reviewers: Dr Simon Chapman
 ---
 
-# Clinical Risk Management System
-
 ## Eatyourpeas Ltd
 
 ### September 2025
