@@ -15,4 +15,5 @@
 * [Deployment](Deployment)
   * [Creating a Release](Deployment/Creating-a-Release)
 * [Clinical Safety](Clinical-Safety)
+  * [Clinical Risk Management System](Clinical-Safety/Clinical-Risk-Management-System)
   * [Clinical Safety Case Report](Clinical-Safety/Clinical-Safety-Case-Report)
