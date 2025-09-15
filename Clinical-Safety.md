@@ -137,7 +137,11 @@ This document is **open-source**, **transparent**, and **intended for public rev
 
 ---
 
-## 10. Conclusion
+## 10. Reporting Risks
+
+In keeping with our commitment to transparency and openness, our Hazard Log is publicly visible and managed in GitHub using the Issues feature. Each Issue represents a Hazard potentially affecting the project. Any hazards or risks please raise an [issue](https://github.com/eatyourpeas/endocrinologist/issues). These will tagged from 1-5 in line with severity.
+
+## 11. Conclusion
 
 The "Endocrinologist" app meets the essential requirements for **clinical safety** in a medical device context. By relying on **offline, deterministic, peer-reviewed calculations**, and **robust input validation**, the app minimizes risks to patients and clinicians. Its **no-internet, no-data model** ensures patient privacy and regulatory compliance.
 
@@ -146,7 +150,6 @@ This safety case is **living documentation** — updated with each new version a
 ---
 
 **Last Updated**: 
-***
 2025-09-15  
 **Maintained by**: Eatyourpeas Ltd
 **Contact**: clinical-safety@eatyourpeas.co.uk  
