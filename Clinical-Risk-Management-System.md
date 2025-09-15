@@ -41,3 +41,9 @@ This CRMS complements existing risk management processes that should be defined 
 This CRMS addresses the requirements of [DCB0129](https://digital.nhs.uk/data-and-information/information-standards/information-standards-and-data-collections-including-extractions/publications-and-notifications/standards-and-collections/dcb0129-clinical-risk-management-its-application-in-the-manufacture-of-health-it-systems#current-release) and [DCB0160](https://digital.nhs.uk/data-and-information/information-standards/information-standards-and-data-collections-including-extractions/publications-and-notifications/standards-and-collections/dcb0160-clinical-risk-management-its-application-in-the-deployment-and-use-of-health-it-systems) and follows best practice in clinical safety, development practice, security, and transparency.
 
 This CRMS will be reviewed and maintained in accordance with the the Eatyourpeas Ltd.'s policies.
+
+| Title | Detail |
+|--|--|
+|***Last Updated:***| 2025-09-15 |
+|***Maintained by:*** | Eatyourpeas Ltd Contact: [clinical-safety@eatyourpeas.co.uk](mailto:clinical-safety@eatyourpeas.co.uk) |
+|***GitHub:*** | https://github.com/eatyourpeas/endocrinologist |
