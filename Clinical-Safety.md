@@ -24,7 +24,8 @@ This document is **open-source**, **transparent**, and **intended for public rev
   - Hydrocortisone replacement
 - **Operating Environment**: iOS and Android (non-internet capable), offline-only
 
-> ✅ **No internet connectivity** — all data processing occurs locally. No data transmission, storage, or cloud sync.
+> [!NOTE] 
+> **No internet connectivity** — all data processing occurs locally. No data transmission, storage, or cloud sync.
 
 ---
 
@@ -50,7 +51,8 @@ This document is **open-source**, **transparent**, and **intended for public rev
 | Outdated formulas | Low | Medium | Low | Formulas are static and version-controlled; no updates via internet |
 | Data privacy breach | None | None | None | No personal data is stored; all input is ephemeral |
 
-> ⚠️ **No data is transmitted, stored, or processed on remote servers** — all processing is local and ephemeral.
+> [!IMPORTANT] 
+> **No data is transmitted, stored, or processed on remote servers** — all processing is local and ephemeral.
 
 ---
 
@@ -129,7 +131,8 @@ This document is **open-source**, **transparent**, and **intended for public rev
   https://github.com/endocrinologist-app/endocrinologist
 - All updates are transparently documented in the [CHANGELOG.md](CHANGELOG.md)
 
-> 📚 **Open Source Commitment**:  
+> [!NOTE] 
+> **Open Source Commitment**:  
 > The Endocrinologist app and its safety documentation are fully open-source. All code, formulas, and safety analysis are available for public review, audit, and improvement.
 
 ---
