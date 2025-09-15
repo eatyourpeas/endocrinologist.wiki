@@ -141,7 +141,7 @@ This document is **open-source**, **transparent**, and **intended for public rev
 
 In keeping with our commitment to transparency and openness, our Hazard Log is publicly visible and managed in GitHub using the Issues feature. Each Issue represents a Hazard potentially affecting the project. Any hazards or risks please raise an [issue](https://github.com/eatyourpeas/endocrinologist/issues). These will tagged from 1-5 in line with severity.
 
---
+---
 
 ## 11. Conclusion
 
